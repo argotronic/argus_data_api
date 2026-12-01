@@ -8,4 +8,4 @@ future, but without breaking code that relies on it in its current form.
 
 Feedback and suggestions for improvements are welcome.
 
-This API version requires Argus Monitor >=7.4.04
+This API version requires Argus Monitor >=7.5.01
